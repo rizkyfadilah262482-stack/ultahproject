@@ -1,1 +1,170 @@
-# ultahproject
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="theme-color" content="#ff4d8d">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy Birthday Azzam 🤍</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Quicksand:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff3f8;--bg2:#ffd6e7;--card:#ffffff;--ink:#4a1330;--pink:#ff4d8d;--deep:#d81b60;--soft:#ffc2dc;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:linear-gradient(180deg,var(--bg),var(--bg2));color:var(--ink);font:500 1.02rem/1.8 Quicksand,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3,.fred{font-family:Fredoka,'Trebuchet MS',system-ui,sans-serif}
+section{max-width:560px;margin:0 auto;padding:36px 20px}
+.btn{border:0;cursor:pointer;font:600 1rem Fredoka,system-ui,sans-serif;color:#fff;background:var(--pink);padding:13px 28px;border-radius:40px;box-shadow:0 8px 20px #ff4d8d66;transition:transform .15s}
+.btn:active{transform:scale(.95)}
+.btn.ghost{background:transparent;color:var(--deep);box-shadow:none;border:2px solid var(--pink)}
+#cover{position:fixed;inset:0;z-index:50;background:linear-gradient(160deg,#ff8fb8,#ff3d85 60%,#d81b60);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;padding:24px;transition:opacity .8s,visibility .8s}
+#cover.gone{opacity:0;visibility:hidden}
+#cover .env{font-size:88px;animation:bob 2s ease-in-out infinite}
+#cover h1{font-size:2.6rem;margin:6px 0;font-weight:700}
+#cover .btn{background:#fff;color:var(--deep);margin-top:20px;box-shadow:0 8px 24px #d81b6055}
+@keyframes bob{50%{transform:translateY(-12px) rotate(3deg)}}
+.hero{text-align:center;padding-top:54px}
+.hero .hb{font:600 1.1rem Fredoka,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--deep)}
+.hero h2{font-size:4.2rem;line-height:1.05;margin:6px 0 4px;font-weight:700;color:var(--pink);text-shadow:3px 3px 0 #fff,6px 6px 0 var(--soft)}
+.hero .age{display:inline-flex;align-items:center;justify-content:center;width:84px;height:84px;border-radius:50%;background:linear-gradient(135deg,#ff7aa8,#ff3d85);color:#fff;font:700 2.4rem Fredoka,sans-serif;margin:14px 0 8px;box-shadow:0 8px 22px #ff4d8d77;animation:pop 2.4s ease-in-out infinite}
+@keyframes pop{50%{transform:scale(1.08)}}
+.hero p{margin:0;opacity:.85}
+.scroll{display:block;margin-top:24px;font-size:1.6rem;animation:bob 1.6s infinite}
+.cakebox{background:var(--card);border-radius:32px;text-align:center;padding:26px 14px 28px;box-shadow:0 12px 34px #ff4d8d30;border:2px dashed var(--soft)}
+.cakebox h3{margin:0;font-size:1.6rem;color:var(--deep)}
+.cakebox p{margin:4px 0 0;opacity:.85}
+#cake{width:min(300px,86%);margin:8px auto 0;display:block;cursor:pointer;overflow:visible}
+.flame{transform-box:fill-box;transform-origin:50% 100%;animation:flick .5s ease-in-out infinite alternate}
+@keyframes flick{from{transform:scale(1,1) rotate(-3deg)}to{transform:scale(.9,1.12) rotate(3deg)}}
+.out .flame{animation:none;opacity:0;transform:scale(.2);transition:.35s}
+.smoke{opacity:0;transform-box:fill-box;transform-origin:center}
+.out .smoke{animation:smoke 2s ease-out forwards}
+@keyframes smoke{0%{opacity:.7;transform:translateY(0) scale(.5)}100%{opacity:0;transform:translateY(-50px) scale(2)}}
+#cake .cakebody{animation:wob 3s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+@keyframes wob{50%{transform:rotate(-1deg) scale(1.01)}}
+#msg{min-height:3.2em;margin:8px 10px 0;font:600 1.15rem Fredoka,sans-serif;color:var(--deep)}
+.actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:6px}
+.gallery{display:flex;flex-direction:column;align-items:center;gap:30px}
+.title{text-align:center;font-size:1.7rem;color:var(--deep);margin:0 0 6px}
+.pol{background:#fff;padding:10px 10px 44px;border-radius:8px;box-shadow:0 12px 28px #d81b6040;width:min(80%,300px);position:relative;transition:transform .3s}
+.pol:nth-child(2){transform:rotate(-3deg)}.pol:nth-child(3){transform:rotate(2.5deg)}.pol:nth-child(4){transform:rotate(-2deg)}
+.pol:hover{transform:rotate(0) scale(1.03)}
+.pol::before{content:"";position:absolute;top:-12px;left:50%;width:70px;height:22px;margin-left:-35px;background:#ffb3d1cc;transform:rotate(-4deg);border-radius:3px}
+.pol img{width:100%;display:block;aspect-ratio:3/4;object-fit:cover;border-radius:4px}
+.pol span{position:absolute;bottom:10px;left:0;right:0;text-align:center;color:#d81b60;font:600 1.1rem Fredoka,sans-serif}
+.p{background:var(--card);border-radius:24px;padding:22px 24px;margin:18px 0;box-shadow:0 8px 22px #ff4d8d22;border:1px solid var(--soft);opacity:0;transform:translateY(26px);transition:.7s}
+.p.show{opacity:1;transform:none}
+.p.first{border-top:6px solid var(--pink)}
+.p h3{margin:0 0 6px;font-size:1.5rem;color:var(--pink)}
+footer{text-align:center;padding:30px 20px 70px}
+footer h3{font-size:1.9rem;color:var(--pink);margin:0 0 14px}
+.heart{position:fixed;top:-30px;z-index:60;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(112vh) rotate(360deg);opacity:.2}}
+</style>
+</head>
+<body>
+<div id="cover">
+  <div class="env">💗</div>
+  <h1>Untuk Azzam</h1>
+  <div>ada hadiah kecil buat kamu 🤍</div>
+  <button class="btn" id="open">Buka hadiahnya</button>
+</div>
+
+<section class="hero">
+  <div class="hb">Happy Birthday</div>
+  <h2>Azzam</h2>
+  <div class="age">17</div>
+  <p>18 Desember 2009 → 18 Desember 2026 🎂</p>
+  <span class="scroll">⌄</span>
+</section>
+
+<section>
+  <div class="cakebox">
+    <h3>Make a wish dulu, bb 🕯️</h3>
+    <p>Tutup mata, bisikin permintaanmu, terus tiup lilinnya!</p>
+    <svg id="cake" viewBox="0 0 300 300" aria-label="Kue ulang tahun">
+      <ellipse cx="150" cy="276" rx="132" ry="16" fill="#ffd1e1"/>
+      <ellipse cx="150" cy="270" rx="122" ry="13" fill="#fff"/>
+      <g class="cakebody">
+        <rect x="45" y="178" width="210" height="92" rx="24" fill="#ff6fa8"/>
+        <path d="M45 200 Q45 178 67 178 H233 Q255 178 255 200 V204 Q245 220 235 204 Q225 220 215 204 Q205 220 195 204 Q185 220 175 204 Q165 220 155 204 Q145 220 135 204 Q125 220 115 204 Q105 220 95 204 Q85 220 75 204 Q65 220 55 204 Q45 220 45 204Z" fill="#fff"/>
+        <rect x="88" y="116" width="124" height="68" rx="20" fill="#ffb3d1"/>
+        <path d="M88 136 Q88 116 108 116 H192 Q212 116 212 136 V140 Q203 154 194 140 Q185 154 176 140 Q167 154 158 140 Q149 154 140 140 Q131 154 122 140 Q113 154 104 140 Q95 154 88 140Z" fill="#fff"/>
+        <circle cx="112" cy="232" r="5.5" fill="#4a1330"/><circle cx="188" cy="232" r="5.5" fill="#4a1330"/>
+        <circle cx="113.5" cy="230" r="1.8" fill="#fff"/><circle cx="189.5" cy="230" r="1.8" fill="#fff"/>
+        <ellipse cx="96" cy="244" rx="10" ry="6" fill="#ff3d85" opacity=".55"/><ellipse cx="204" cy="244" rx="10" ry="6" fill="#ff3d85" opacity=".55"/>
+        <path d="M140 238 Q150 250 160 238" stroke="#4a1330" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+        <g fill="#ffd54f"><rect x="62" y="214" width="8" height="3" rx="1.5" transform="rotate(30 66 215)"/><rect x="232" y="256" width="8" height="3" rx="1.5" transform="rotate(-30 236 257)"/><rect x="70" y="256" width="8" height="3" rx="1.5" transform="rotate(60 74 257)"/></g>
+        <g fill="#7ad7f0"><rect x="226" y="214" width="8" height="3" rx="1.5" transform="rotate(-40 230 215)"/><rect x="132" y="258" width="8" height="3" rx="1.5"/></g>
+        <circle cx="150" cy="124" r="0" />
+        <g>
+          <rect x="116" y="84" width="10" height="34" rx="3" fill="#7ad7f0"/><rect x="145" y="84" width="10" height="34" rx="3" fill="#ffd54f"/><rect x="174" y="84" width="10" height="34" rx="3" fill="#b79cff"/>
+          <g stroke="#fff" stroke-width="3" opacity=".7"><path d="M116 94l10-4M116 104l10-4M116 114l10-4"/><path d="M145 94l10-4M145 104l10-4M145 114l10-4"/><path d="M174 94l10-4M174 104l10-4M174 114l10-4"/></g>
+          <g transform="translate(121 82)"><path class="flame" d="M0 0 Q-9 -12 0 -28 Q9 -12 0 0Z" fill="#ff9d2e"/><path class="flame" d="M0 -2 Q-4 -9 0 -17 Q4 -9 0 -2Z" fill="#ffe27a"/></g>
+          <g transform="translate(150 82)"><path class="flame" style="animation-delay:.15s" d="M0 0 Q-9 -12 0 -28 Q9 -12 0 0Z" fill="#ff9d2e"/><path class="flame" style="animation-delay:.15s" d="M0 -2 Q-4 -9 0 -17 Q4 -9 0 -2Z" fill="#ffe27a"/></g>
+          <g transform="translate(179 82)"><path class="flame" style="animation-delay:.3s" d="M0 0 Q-9 -12 0 -28 Q9 -12 0 0Z" fill="#ff9d2e"/><path class="flame" style="animation-delay:.3s" d="M0 -2 Q-4 -9 0 -17 Q4 -9 0 -2Z" fill="#ffe27a"/></g>
+          <circle class="smoke" cx="121" cy="70" r="7" fill="#b8a8b0"/><circle class="smoke" cx="150" cy="70" r="7" fill="#b8a8b0" style="animation-delay:.15s"/><circle class="smoke" cx="179" cy="70" r="7" fill="#b8a8b0" style="animation-delay:.3s"/>
+        </g>
+      </g>
+    </svg>
+    <div id="msg">Tap kuenya atau tombol di bawah 👇</div>
+    <div class="actions">
+      <button class="btn" id="blow">Tiup lilin 💨</button>
+      <button class="btn ghost" id="mic">🎤 Tiup beneran</button>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h3 class="title">Kenangan kita 📸</h3>
+  <div class="gallery">
+    <div class="pol"><img src="images/foto-1.png" alt="Foto kita" loading="lazy" style="object-position:50% 8%"><span>us 🤍</span></div>
+    <div class="pol"><img src="images/foto-2.png" alt="Foto lucu kita" loading="lazy" style="object-position:50% 25%"><span>lucu banget 😆</span></div>
+    <div class="pol"><img src="images/foto-3.png" alt="Foto kita bersama" loading="lazy" style="object-position:50% 50%"><span>my favorite person</span></div>
+  </div>
+</section>
+
+<section>
+  <h3 class="title">Surat kecil buat kamu 💌</h3>
+  <div class="p first"><h3>haloo my handsome, my love, my world! 🤍</h3>
+  i don't know if you'll get bored or not with my long words, i hope not! i hope you always like me give this, i want to hug you on your birthday, i want to say....</div>
+  <div class="p">happy birthday to u cintakuu! selamat bertambah usiaa bb, di umur yang ke 17 inii aku berdoa semoga kamu selaluu dalam lindungan Allah Swt. selaluu sehatt, selaluu baikk, dan menjadii seseorang yang selaluu ingin tumbuh menjadii lebih baikk. jadi pribadi yang lebih baikk buat diri sendirii dan orang lainn yaa bb.</div>
+  <div class="p">ternyata ngga kerasa yaa kitaa uda jalanin hari bersamaa! kitaa merayakann barengg dann memperbaikii hubungan terus meneruss, and hopefully it will always be like that, it will never leave my life again cintakuu🤍🤍</div>
+  <div class="p">my wish for you on your birthday, whatever you ask may you receive, whatever you are looking for may you find it, whatever you want may it be fulfilled on your birthday, I hope you will walk on this journey knowing that you are mine baby, I hope even if things sometimes don't go your way you won't stop trying, you won't give up on yourself and in your last days, I hope you will remind yourself From this word "you deserve better, you deserve to be loved and celebrated in any way!! I really hope and pray for you, may you continue to be given health, abundance, surrounded by good and useful people, my love✨</div>
+  <div class="p">aku akan jadi seseorang yang selalu bangga sama kamu, sama perjalanan kamu, sama semuaa yg kamuu lakuinn. aku akan selaluu support keinginan kamuu, hobi kamuu, dan hal hal lain yg kamuu lagii tekuninn. aku akan selalu disini nemenin kamuu, percayalah ituu. kalo kamu butuhin orang buat hal "apapun" kabarin aku okayy? aku akan selaluu ada buat kamuu dimanapun dan kapanpunn, i will always endeavour for that</div>
+  <div class="p">honey if you feel your world feels heavy, i'm here who can make a little joy and tranquillity for you dear, i will continue to be here to accompany you, be a place to complain to you, your story, to be a home that is not in the form of a house🏡</div>
+  <div class="p">terimakasii sudaa menemanii aku sayangg, kitaa lanjut ke tahunn tahun berikutnyaa sampee selamanya yaa bb? kitaa selalu rayakann ulang tahunn kitaa berduaa</div>
+</section>
+
+<footer>
+  <h3>Happy 17th Birthday, Azzam 🎂🤍</h3>
+  <button class="btn" id="more">💖 Hujan hati</button>
+</footer>
+
+<script>
+function hearts(n){for(var i=0;i<n;i++){var h=document.createElement('div');h.className='heart';h.textContent=['🩷','💗','💖','💕','✨','🎉'][i%6];h.style.left=Math.random()*100+'vw';h.style.fontSize=(14+Math.random()*22)+'px';h.style.animationDuration=(3+Math.random()*3)+'s';h.style.animationDelay=(Math.random()*1.5)+'s';document.body.appendChild(h);setTimeout(function(x){x.remove()},7500,h)}}
+var cake=document.getElementById('cake'),msg=document.getElementById('msg'),blowBtn=document.getElementById('blow'),lit=true,micStream=null;
+function blow(){
+  if(!lit){lit=true;cake.classList.remove('out');msg.textContent='Lilinnya nyala lagi! Tiup lagi yuk 🕯️';blowBtn.textContent='Tiup lilin 💨';return}
+  lit=false;cake.classList.add('out');hearts(55);
+  msg.textContent='Yeay! Semoga semua permintaanmu terkabul, Azzam 🥳🤍';blowBtn.textContent='Nyalakan lagi 🔥';
+  if(micStream){micStream.getTracks().forEach(function(t){t.stop()});micStream=null}
+}
+cake.onclick=blow;blowBtn.onclick=blow;
+document.getElementById('open').onclick=function(){document.getElementById('cover').classList.add('gone');hearts(30)};
+document.getElementById('more').onclick=function(){hearts(45)};
+document.getElementById('mic').onclick=function(){
+  if(!lit)return;
+  try{
+    navigator.mediaDevices.getUserMedia({audio:true}).then(function(s){
+      micStream=s;var ctx=new (window.AudioContext||window.webkitAudioContext)(),an=ctx.createAnalyser();an.fftSize=512;ctx.createMediaStreamSource(s).connect(an);
+      var d=new Uint8Array(an.fftSize),n=0;msg.textContent='Ayo tiup ke arah HP-mu... 💨';
+      (function tick(){if(!micStream)return;an.getByteTimeDomainData(d);var m=0;for(var i=0;i<d.length;i++){m=Math.max(m,Math.abs(d[i]-128))}
+        n=m>70?n+1:0;if(n>4){blow();return}requestAnimationFrame(tick)})();
+    }).catch(function(){msg.textContent='Mic tidak bisa dipakai, tap kuenya aja ya 🤍'});
+  }catch(e){msg.textContent='Mic tidak bisa dipakai, tap kuenya aja ya 🤍'}
+};
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('show')})},{threshold:.15});
+document.querySelectorAll('.p').forEach(function(p){io.observe(p)});
+</script>
+</body>
+</html>
